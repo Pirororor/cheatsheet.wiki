@@ -8,7 +8,7 @@
 
 <details>
   <summary>MySQL</summary>
-  [[Set Up Master and Slave]]
+  [[Set Up Master and Slave|MySQL - Set Up Master and Slave]]
 </details>
 
 
