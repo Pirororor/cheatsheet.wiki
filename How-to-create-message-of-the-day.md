@@ -22,3 +22,5 @@ service sshd restart
 ```
 
 You can now have a message whenever you log in!
+
+[[images/message-of-the-day.jpg]]
