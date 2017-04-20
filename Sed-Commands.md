@@ -68,3 +68,4 @@ sed -i '$ foo' FILE_TO_CHANGE.txt
 e.g This changes FILE_TO_CHANGE.txt by changing all 'foo' to 'bar', and saves the original file to a backup file called FILE_TO_CHANGE.txt.aaaabak
 ```
 sed -i.aaaabak 's/foo/bar/' FILE_TO_CHANGE.txt
+```
