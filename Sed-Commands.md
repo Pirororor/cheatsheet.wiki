@@ -14,6 +14,7 @@ sed 's:foo:bar:' FILE_TO_CHANGE.txt
 ## Search and replace using Regular Expression
 
 e.g This searches for strings that matches 'ABC_________,' and removes the comma. You can group the regex you want inside brackets '( )' and use them later using \1, \2, \n where n is the nth bracket
+
 ```
 sed -E 's:(ABC)([^,]*)([,]):\1\2:' FILE_TO_CHANGE.txt
 ```
@@ -30,6 +31,7 @@ sed '/foo/d' FILE_TO_CHANGE.txt
 e.g This removes the 4th line from the file
 ```
 sed '4d' FILE_TO_CHANGE.txt
+```
 
 ## Remove line i to line j
 
