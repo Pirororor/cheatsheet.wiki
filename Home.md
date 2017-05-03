@@ -7,7 +7,6 @@
 
   [[How to create message of the day]]
 
-
   [[How to set Proxy]]
 </details>
 
