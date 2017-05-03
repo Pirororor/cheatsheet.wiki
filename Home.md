@@ -3,11 +3,11 @@
 ## Server Stuff
 <details>
   <summary>Linux</summary>
-  [[Sed Commands]]
 
-  [[How to create message of the day]]
-
+  [[Sed Commands]]  
+  [[How to create message of the day]]  
   [[How to set Proxy]]
+
 </details>
 
 <details>
